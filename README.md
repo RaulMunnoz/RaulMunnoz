@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hola, soy Raúl Muñoz 👋
 
-<!--
-**RaulMunnoz/RaulMunnoz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Sobre mí
 
-Here are some ideas to get you started:
+🎓 Estudiante de Ingeniería en Sistemas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Interesado en desarrollo de software, bases de datos e inteligencia artificial.
+
+🌱 Actualmente aprendiendo:
+- Java
+- SQL
+- Node.js
+- Git y GitHub
+- Desarrollo Web
+
+## Tecnologías
+
+- Java
+- MySQL
+- Oracle Database
+- HTML
+- CSS
+- Node.js
+- Power BI
+- Excel
+
+## Proyectos
+
+Próximamente estaré publicando proyectos académicos y personales.
+
+## Contacto
+
+- LinkedIn: Próximamente
+- Correo: antonio.guerram24@gmail.com
