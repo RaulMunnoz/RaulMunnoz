@@ -15,14 +15,25 @@
 
 ## Tecnologías
 
+### Lenguajes
 - Java
+- SQL
+- JavaScript (básico)
+
+### Bases de Datos
 - MySQL
 - Oracle Database
+
+### Herramientas
+- Git
+- GitHub
+- Power BI
+- Excel Avanzado
+
+### Desarrollo Web
 - HTML
 - CSS
-- Node.js
-- Power BI
-- Excel
+- Node.js (básico)
 
 ## Proyectos
 
